@@ -24,7 +24,7 @@ The migration process started in April / 2016 and reached the conclusion of its 
 6 - Ordering Information Screen 1
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.20.55.png)
 
-7 - One of The Report screens
+7 - Item Parameterization Based on Order Type Screen
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.22.28.png)
 
 8 - One of The Report screens
