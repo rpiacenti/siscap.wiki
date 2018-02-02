@@ -24,13 +24,14 @@ The migration process started in April / 2016 and reached the conclusion of its 
 6 - Ordering Information Screen 1
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.20.55.png)
 
-7 - One of The Report screens 
+7 - One of The Report screens
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.22.28.png)
 
-8 - Report Output Screen
+8 - One of The Report screens
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.24.46.png)
 
-9 - Parameterization Screen of the Order Response Schedule![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.25.47.png)
+9 - Report Output Screen
+![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.25.47.png)
 
-10 -
+10 - Parameterization Screen of the Order Response Schedule
 ![](https://github.com/rpiacenti/siscap/blob/master/src/main/webapp/resources/img/Screns_SIS%7CCAP/Screen%20Shot%202018-02-01%20at%2014.26.51.png)
